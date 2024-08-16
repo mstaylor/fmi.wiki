@@ -17,5 +17,6 @@ that can be used.  The following steps outline usage:
 ![](images/ecs2.png)
 
 5) Select Create at the bottom of the page
+6) After the Rendezvous server starts, you will need to extract the public ip address from the task.  We will use that as the IP address for the A Route 53 record.
 
 
