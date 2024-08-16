@@ -1,6 +1,6 @@
 The Faas Message Interface(FMI) uses the [TCPunch](https://github.com/spcl/TCPunch) 
 communication library and Rendezvous server to establish socket
-communication between two AWS Lambda functions.  In order to run FMI Python
+communication between N AWS Lambda functions.  In order to run FMI Python
 scripts, it is necessary to deploy a Rendezvous Server on the public internet.
 
 The UVA DS5110 AWS account has includes a prebuilt Docker image
