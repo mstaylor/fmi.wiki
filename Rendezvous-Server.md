@@ -20,4 +20,4 @@ that can be used.  The following steps outline usage:
 6) After the Rendezvous server starts, you will need to extract the public ip address from the task.  We will use that as the IP address for the A Route 53 record.
 7) Navigate to the AWS Route 53 service, select the uva-ds5110.com hosted zone, and update the rendezvous.uva-ds5110.com record with the IP Address retrieved from the previous step. 
 
-8) ![](images/route53.png)
+![](images/route53.png)
