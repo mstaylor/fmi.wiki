@@ -3,6 +3,6 @@ be found [here](https://github.com/spcl/fmi).  FMI provides an interface modeled
 and supports both direct and point-to-point communication.
 
 
-In order to execute collective operations on AWS, a [[Rendezvous Server]], an [AWS Lambda Container]([[Lambda Functions]]) and a custom Step 
+In order to execute collective operations on AWS, a [[Rendezvous Server]], an AWS [Lambda Function [Lambda Functions]] and a custom Step 
 functions is used.
 
