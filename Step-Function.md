@@ -11,4 +11,21 @@ AWS Lambda fmi_executor payloads.  The format of the input payload is:
 }
 ```
 
-In this payload we use world_size to represent the number of lambda functions to invoke, bucket to represent the S3 bucket that contains the fmi python script, and script to represent the path on the S3 bucket where the script can be found.
+In this payload we use *world_size* to represent 
+the number of lambda functions to invoke, *bucket* 
+to represent the S3 bucket that contains the fmi 
+python script, and *script* to represent the path 
+on the S3 bucket where the script can be found.
+
+To edit the input payload:
+1) Navigate to the AWS Step Function service
+2) Select the MyStateMachine-e5ydt2afc state machine
+3) Select edit to edit the state machine
+4) Select the Lambda init state
+5) On the right, scroll to the payload section
+
+![](images/statemachine1.png)
+
+It is suggested that students replicate both the state 
+machine and the fmi_init AWS Lambda Function for 
+experiments or class projects.
