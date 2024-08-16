@@ -44,5 +44,6 @@ def lambda_handler(event, context):
 
 
     for i in range(0, int(world_size)):
+...
 ```
 
