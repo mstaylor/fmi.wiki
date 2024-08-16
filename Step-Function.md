@@ -29,3 +29,5 @@ To edit the input payload:
 It is suggested that students replicate both the state 
 machine and the fmi_init AWS Lambda Function for 
 experiments or class projects.
+
+To execute the state machine, Select the Execute button.
