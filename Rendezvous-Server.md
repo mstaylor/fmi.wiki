@@ -7,7 +7,15 @@ The UVA DS5110 AWS account has includes a prebuilt Docker image
 that can be used.  The following steps outline usage:
 
 1) Navigate to the AWS Elastic Container Service (ECS) via the AWS Console
-   ![](images/ecs1.png)
-2) Next, select the rendezvous-tcpunch-fargate-task from the list and select rendezvous-tcpunch-fargate-task:1
-3) 
+
+![](images/ecs1.png)
+
+2) Select the rendezvous-tcpunch-fargate-task from the list and select rendezvous-tcpunch-fargate-task:1
+3) Select the Deploy option, Select the fargate1 cluster and select the launch type as FARGATE.
+4) Scroll down to the Networking section and choose the open access security group as the only security group associated with this task.
+
+![](images/ecs2.png)
+
+5) Select Create at the bottom of the page
+
 
