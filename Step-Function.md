@@ -10,3 +10,5 @@ AWS Lambda fmi_executor payloads.  The format of the input payload is:
   "script": "scripts/fmi-test.py"
 }
 ```
+
+In this payload we use world_size to represent the number of lambda functions to invoke, bucket to represent the S3 bucket that contains the fmi python script, and script to represent the path on the S3 bucket where the script can be found.
