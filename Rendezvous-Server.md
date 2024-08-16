@@ -8,5 +8,6 @@ that can be used.  The following steps outline usage:
 
 1) Navigate to the AWS Elastic Container Service (ECS) via the AWS Console
    ![](images/ecs1.png)
-2) Next
+2) Next, select the rendezvous-tcpunch-fargate-task from the list and select rendezvous-tcpunch-fargate-task:1
+3) 
 
