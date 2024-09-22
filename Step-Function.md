@@ -31,3 +31,5 @@ machine and the fmi_init AWS Lambda Function for
 experiments or class projects.
 
 To execute the state machine, Select the Execute button.
+
+A video explaining this process can be found ![here](videos/video1529911804.mp4).
