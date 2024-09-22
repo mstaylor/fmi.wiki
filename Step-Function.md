@@ -32,4 +32,4 @@ experiments or class projects.
 
 To execute the state machine, Select the Execute button.
 
-A video explaining this process can be found [here](https://github.com/mstaylor/fmi/tree/main/videos/video1529911804.mp4).
+A video explaining this process can be found [here](https://fmi-lambda-demo.s3.amazonaws.com/videos/video1529911804.mp4).
