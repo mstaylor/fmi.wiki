@@ -33,3 +33,12 @@ experiments or class projects.
 To execute the state machine, Select the Execute button.
 
 A video explaining this process can be found [here](https://fmi-lambda-demo.s3.amazonaws.com/videos/video1529911804.mp4).
+
+Each student will receive a step function assignment from the Professor of the course.  Make sure you use the assigned step function for your lab.
+
+To get started complete the following:
+1) Create an S3 bucket that will host your python script
+2) Create a folder structure within your S3 bucket
+3) Upload a python script to the created folder
+4) Execute the step function and validate results in the following log group: /aws/lambda/fmi_executor
+5) Remember to log something that uniquely identifies your execution in the python script.  This will help you locate your execution.
