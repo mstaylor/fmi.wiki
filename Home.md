@@ -7,6 +7,7 @@ This document contains links to development and execution of the FMI library
     - [[Rendezvous Server]]
     - [[Lambda Functions]]
     - [[Step Function]]
+    - [[AI For Astronomy Inference]]
     
 
 
